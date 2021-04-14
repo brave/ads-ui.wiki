@@ -6,7 +6,15 @@
 
 _1. First acquire an API access token with your Brave Ads account credentials:_
 
-```curl -d '{"email": "<EMAIL>", "password": "<PASSWORD>"}' -H 'Content-Type: application/json' ads-serve.brave.com/v1/auth/token```
+```
+curl --request POST \
+  --url https://ads-serve.brave.com/v1/auth/token \
+  --header 'Content-Type: application/json' \
+  --data '{
+	"email": "<EMAIL>",
+	"password": "<PASSWORD>"
+}'
+```
 
 ---
 
