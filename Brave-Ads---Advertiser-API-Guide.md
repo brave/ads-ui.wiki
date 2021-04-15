@@ -18,21 +18,31 @@ curl --request POST \
 
 ---
 
-_2. Download reports for a given campaign id in CSV format_
+_2. Retrieve list of Campaigns:_
+Your Brave Account Manager can provide you with your Advertiser ID.
 
 ```
-headers = {
-    'authorization': 'Bearer *** API Access Token ***',
-    'content-type': 'application/json',
-}
-
-GET https://ads-serve.brave.com/v1/report/campaign/csv/:campaignId
+curl --request POST \
+  --url https://ads-serve.brave.com/graphql \
+  --header 'Authorization: Bearer <ACCESS_TOKEN>' \
+  --header 'Content-Type: application/json' \
+  --data '{"query":" query{   advertiser(id: \"<ADVERTISER_ID>\"){\n  campaigns{\n    name\n    id\n  }\n}}"}'
 ```
 
 ---
 
-_3. Reporting currently contains the following fields:_
+_3. Download reports for a given campaign id in CSV format_
 
-```Day/Hour	Advertiser Name	Campaign Name	Creative Instance ID	Creative Title	Creative Body	Creative URL	View Counts	Click Counts	Dismissed Counts	Landed Counts	Conversion Counts	OS	Segments```
+```
+curl --request GET --url https://ads-serve.brave.com/v1/report/campaign/csv/<CAMPAIGN_ID> \
+  --header 'Authorization: Bearer <ACCESS_TOKEN>' \
+  --header 'Content-Type: application/json'
+```
+
+---
+
+_4. Reporting currently contains the following fields:_
+
+```Day/Hour,Advertiser Name,Campaign Name,Campaign ID,Creative Set ID,Creative Instance ID,Creative Title,Creative Body,Creative URL,View Counts,Click Counts,Dismissed Counts,Landed Counts,Conversion Counts,OS,Segments```
 
 
