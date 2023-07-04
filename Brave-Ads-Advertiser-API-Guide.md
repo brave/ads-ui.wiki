@@ -41,7 +41,7 @@ curl --request GET --url https://ads-serve.brave.com/v1/report/campaign/csv/<CAM
 ```
 v1 Reporting Endpoint contains the following fields:
 
-```Day/Hour,Advertiser Name,Campaign Name,Campaign ID,Creative Set ID,Creative Instance ID,Creative Title,Creative Body,Creative URL,View Counts,Click Counts,Dismissed Counts,Landed Counts,Conversion Counts,OS,Segments```
+```Day/Hour,Advertiser Name,Campaign Name,Campaign ID,Creative Set ID,Creative Set Name,Creative Instance ID,Creative Title,Creative Body,Creative URL,View Counts,Click Counts,Dismissed Counts,Landed Counts,Conversion Counts,OS,Segment```
 
 ### v2 Endpoint
 ```
