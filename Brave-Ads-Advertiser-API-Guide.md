@@ -10,7 +10,7 @@
 
 #### Example Request
 ```
-curl --request gET \
+curl --request GET \
   --url https://ads-serve.brave.com/v1/api/campaigns \
   --header 'X-Brave-Api-Key: <API_KEY>' \
 ```
