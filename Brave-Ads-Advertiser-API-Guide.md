@@ -27,6 +27,7 @@ Day/Hour,Advertiser Name,Campaign Name,Campaign ID,Creative Set ID,Creative Set 
 #### Shared Optional Parameters
 - `from` (date in UTC) - Fetch data on or after specified date. Defaults to campaign start date if not specified. Format: `YYYY-MM-DD`
 - `to` (date in UTC) - Fetch data up to specified date. Defaults to campaign end date if not specified. Format: `YYYY-MM-DD`
+- `country` - Add country column to report. Defaults to false. Format `true`
 
 #### v1 Reporting
 Returns all fields specified above, as well as an additional `Segment` column between `OS` and `Spend` <br />
