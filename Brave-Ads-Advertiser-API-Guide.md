@@ -33,13 +33,13 @@ Day/Hour,Advertiser Name,Campaign Name,Campaign ID,Creative Set ID,Creative Set 
 Returns all fields specified above, as well as an additional `Segment` column between `OS` and `Spend` <br />
 i.e: `...Conversion Counts,OS,Segment,Spend,View-through Conversion Counts...`
 ```
-GET https://ads-serve.brave.com/v1/report/campaign/csv/:campaignId
+GET https://ads-serve.brave.com/v1/report/campaign/csv/<CAMPAIGN_ID_HERE>
 ```
 
 #### v2 Reporting
 Returns all fields specified above
 ```
-GET https://ads-serve.brave.com/v2/report/campaign/csv/:campaignId
+GET https://ads-serve.brave.com/v2/report/campaign/csv/<CAMPAIGN_ID_HERE>
 ```
 
 # Making Requests
